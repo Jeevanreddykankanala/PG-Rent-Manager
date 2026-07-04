@@ -1,0 +1,134 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="card shadow">
+
+    <div class="card-header bg-warning text-dark">
+
+        <h3>Edit Hosteler</h3>
+
+    </div>
+
+    <div class="card-body">
+
+        <form method="POST">
+
+            <div class="row">
+
+                <div class="col-md-6 mb-3">
+
+                    <label class="form-label">Name</label>
+
+                    <input
+                        type="text"
+                        name="name"
+                        class="form-control"
+                        value="{{ hosteler.name }}"
+                        required>
+
+                </div>
+
+                <div class="col-md-6 mb-3">
+
+                    <label class="form-label">Room Number</label>
+
+                    <input
+                        type="text"
+                        name="room_number"
+                        class="form-control"
+                        value="{{ hosteler.room_number }}"
+                        required>
+
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="col-md-6 mb-3">
+
+                    <label class="form-label">Mobile Number</label>
+
+                    <input
+                        type="text"
+                        name="mobile"
+                        class="form-control"
+                        value="{{ hosteler.mobile }}"
+                        required>
+
+                </div>
+
+                <div class="col-md-6 mb-3">
+
+                    <label class="form-label">Monthly Rent</label>
+
+                    <input
+                        type="number"
+                        step="0.01"
+                        name="monthly_rent"
+                        class="form-control"
+                        value="{{ hosteler.monthly_rent }}"
+                        required>
+
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="col-md-6 mb-3">
+
+                    <label class="form-label">Joining Date</label>
+
+                    <input
+                        type="date"
+                        name="joining_date"
+                        class="form-control"
+                        value="{{ hosteler.joining_date.strftime('%Y-%m-%d') }}"
+                        required>
+
+                </div>
+
+                <div class="col-md-6 mb-3">
+
+                    <label class="form-label">Next Payment Date</label>
+
+                    <input
+                        type="date"
+                        name="next_payment_date"
+                        class="form-control"
+                        value="{{ hosteler.next_payment_date.strftime('%Y-%m-%d') }}"
+                        required>
+
+                </div>
+
+            </div>
+
+            <div class="mt-4">
+
+                <button
+                    type="submit"
+                    class="btn btn-success">
+
+                    Update Hosteler
+
+                </button>
+
+                <a
+                    href="{{ url_for('hostelers.hosteler_details', hosteler_id=hosteler.id) }}"
+                    class="btn btn-secondary">
+
+                    Cancel
+
+                </a>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+{% endblock %}

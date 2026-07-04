@@ -1,0 +1,67 @@
+body {
+    background-color: #f5f6f8;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    padding: 12px 0;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+/* Table */
+table {
+    background: white;
+}
+
+table th {
+    font-size: 14px;
+}
+
+table td {
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 8px;
+}
+
+/* Badges */
+.badge {
+    padding: 6px 10px;
+    border-radius: 8px;
+}
+
+/* Dashboard summary cards */
+.summary-card {
+    padding: 15px;
+    border-radius: 12px;
+    color: white;
+    text-align: center;
+}
+
+/* Hover effect */
+table tbody tr:hover {
+    background-color: #f1f3f5;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+
+    table {
+        font-size: 12px;
+    }
+
+    .btn {
+        font-size: 12px;
+        padding: 5px 8px;
+    }
+}
